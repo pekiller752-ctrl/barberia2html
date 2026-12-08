@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Barbería — Estilo Clásico y Precisión</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav-wrap">
+      <a href="#inicio" class="brand">
+        <span class="brand-name">Casa Navaja</span>
+        <span class="brand-sub">Barbería &amp; Estilo</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+
+      <nav id="mainNav">
+        <ul>
+          <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+          <li><a href="#servicios" class="nav-link">Servicios</a></li>
+          <li><a href="#galeria" class="nav-link">Galería</a></li>
+          <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+          <li><a href="#cita" class="nav-link">Cita</a></li>
+          <li><a href="#contacto" class="nav-link">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#cita" class="btn btn-outline">Mi Cita</a>
+        <a href="#reservar-cita" class="btn btn-primary">Reservar Cita</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- INICIO -->
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Precisión clásica y detalle moderno</span>
+          <h1>Cortes limpios, barba impecable y <span>reserva directa</span></h1>
+          <p>
+            Atención personalizada con barberos especialistas, herramientas desinfectadas y horarios puntuales. Elige tu servicio, selecciona tu turno y envía tu confirmación al instante por WhatsApp.
+          </p>
+          <div class="hero-cta">
+            <a href="#reservar-cita" class="btn btn-primary">Reservar Cita</a>
+            <a href="#servicios" class="btn btn-outline">Ver Servicios</a>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric">
+              <strong>+8 años</strong>
+              <span>Oficio y técnica</span>
+            </div>
+            <div class="metric">
+              <strong>30–45 min</strong>
+              <span>Tiempo por sesión</span>
+            </div>
+            <div class="metric">
+              <strong>WhatsApp</strong>
+              <span>Confirmación directa</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <img
+            src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=1000&q=80"
+            alt="Silla y estación de barbería profesional"
+            onerror="this.src='https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1000&q=80'"
+          />
+          <div class="hero-badge">
+            <div>
+              <strong>Lun a Sáb · 9:00 AM – 8:00 PM</strong>
+              <span>Agenda abierta con respuesta inmediata</span>
+            </div>
+            <a href="#reservar-cita" class="btn btn-burgundy">Agendar</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="section section-fade-gray">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Servicios</span>
+          <h2 class="section-title">Servicios diseñados para cada estilo</h2>
+          <p class="section-desc">
+            Selecciona una categoría o haz clic en agendar para precargar el servicio en tu reservación.
+          </p>
+        </div>
+
+        <div class="filter-bar" id="serviceFilters">
+          <button class="filter-btn active" data-filter="todos">Todos</button>
+          <button class="filter-btn" data-filter="cabello">Cabello</button>
+          <button class="filter-btn" data-filter="barba">Barba</button>
+          <button class="filter-btn" data-filter="paquete">Paquetes</button>
+        </div>
+
+        <div class="services-grid" id="servicesGrid"></div>
+      </div>
+    </section>
+
+    <!-- GALERÍA -->
+    <section id="galeria" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Galería</span>
+          <h2 class="section-title">Trabajos recientes en cabina</h2>
+          <p class="section-desc">
+            Degradados limpios, contornos definidos y perfilado con toalla caliente. Toca cualquier imagen para ampliar.
+          </p>
+        </div>
+
+        <div class="filter-bar" id="galleryFilters">
+          <button class="filter-btn active" data-filter="todos">Todo</button>
+          <button class="filter-btn" data-filter="fade">Fade &amp; Clásico</button>
+          <button class="filter-btn" data-filter="barba">Barba &amp; Navaja</button>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section id="nosotros" class="section section-fade-gray">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Nosotros</span>
+          <h2 class="section-title">El oficio de la barbería bien ejecutado</h2>
+          <p class="section-desc">
+            Combinamos disciplina técnica, higiene estricta y un ambiente tranquilo sin esperas innecesarias.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card">
+            <h3>Nuestra filosofía</h3>
+            <p class="section-desc" style="margin-top: 8px;">
+              Cada corte se adapta a la estructura de tu cabeza, dirección de crecimiento y rutina diaria para que el estilo mantenga su forma con el paso de los días.
+            </p>
+            <div class="about-pillars">
+              <div class="pillar">
+                <strong>Higiene y esterilización</strong>
+                <span>Navajas nuevas por cliente y desinfección constante de máquinas.</span>
+              </div>
+              <div class="pillar">
+                <strong>Puntualidad real</strong>
+                <span>Trabajamos con cita programada para respetar tu tiempo.</span>
+              </div>
+              <div class="pillar">
+                <strong>Asesoría honesta</strong>
+                <span>Te recomendamos largos y acabados que favorecen tu rostro.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="barbers-grid" id="barbersGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CITA Y RESERVAR CITA -->
+    <section id="cita" class="section">
+      <div class="container" id="reservar-cita">
+        <div class="section-header">
+          <span class="eyebrow">Cita y Reservar Cita</span>
+          <h2 class="section-title">Agenda tu turno y envíalo a WhatsApp</h2>
+          <p class="section-desc">
+            Completa los datos de tu cita. Al confirmar, se genera tu comprobante y se abre WhatsApp con el resumen listo para enviar.
+          </p>
+        </div>
+
+        <div class="booking-grid">
+          <form class="booking-panel" id="bookingForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="clientName">Nombre completo *</label>
+                <input type="text" id="clientName" placeholder="Ej. Carlos Mendoza" required />
+              </div>
+              <div class="form-group">
+                <label for="clientPhone">Tu teléfono *</label>
+                <input type="tel" id="clientPhone" placeholder="Ej. 55 1234 5678" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="serviceSelect">Servicio *</label>
+                <select id="serviceSelect" required></select>
+              </div>
+              <div class="form-group">
+                <label for="barberSelect">Barbero *</label>
+                <select id="barberSelect" required></select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="bookingDate">Fecha *</label>
+                <input type="date" id="bookingDate" required />
+              </div>
+              <div class="form-group">
+                <label for="whatsappTarget">WhatsApp de la barbería (con lada) *</label>
+                <input type="tel" id="whatsappTarget" value="5215512345678" placeholder="Ej. 5215512345678" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Horario disponible *</label>
+              <div class="slots-wrap" id="slotsWrap"></div>
+              <input type="hidden" id="bookingTime" required />
+            </div>
+
+            <div class="form-group">
+              <label for="bookingNotes">Notas del corte (opcional)</label>
+              <textarea id="bookingNotes" rows="2" placeholder="Ej. Taper bajo, dejar textura arriba, perfilado natural..."></textarea>
+            </div>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+              <button type="submit" class="btn btn-primary" id="submitBookingBtn">
+                Confirmar y Enviar por WhatsApp
+              </button>
+              <button type="button" class="btn btn-outline" id="resetFormBtn">
+                Limpiar campos
+              </button>
+            </div>
+
+            <div class="feedback-msg" id="bookingFeedback"></div>
+          </form>
+
+          <aside class="ticket-card" id="ticketCard">
+            <div class="ticket-header">
+              <div>
+                <span style="font-size: 0.75rem; color: var(--gray-text); display: block;">COMPROBANTE DE CITA</span>
+                <strong id="ticketCode" style="font-size: 1.05rem;">SIN RESERVA ACTIVA</strong>
+              </div>
+              <span class="status-pill" id="ticketStatus">Pendiente</span>
+            </div>
+
+            <ul class="ticket-list" id="ticketDetails">
+              <li><span>Cliente</span><strong>—</strong></li>
+              <li><span>Servicio</span><strong>—</strong></li>
+              <li><span>Barbero</span><strong>—</strong></li>
+              <li><span>Fecha y hora</span><strong>—</strong></li>
+              <li><span>Total estimado</span><strong>—</strong></li>
+            </ul>
+
+            <div class="ticket-actions">
+              <a href="#" target="_blank" rel="noopener" class="btn btn-burgundy" id="whatsappDirectBtn" style="pointer-events: none; opacity: 0.5;">
+                Enviar a WhatsApp
+              </a>
+              <button type="button" class="btn btn-outline" id="editBookingBtn" disabled>
+                Modificar
+              </button>
+              <button type="button" class="btn btn-dark" id="cancelBookingBtn" disabled>
+                Cancelar cita
+              </button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="section section-fade-gray">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Contacto</span>
+          <h2 class="section-title">Visítanos o escríbenos directo</h2>
+          <p class="section-desc">
+            Resolvemos dudas sobre disponibilidad, grupos o servicios especiales.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="info-box">
+            <div class="info-item">
+              <strong>Ubicación</strong>
+              <p>Av. Principal #240, Local 4, Col. Centro</p>
+            </div>
+            <div class="info-item">
+              <strong>Horario de atención</strong>
+              <p>Lunes a Sábado de 9:00 AM a 8:00 PM</p>
+            </div>
+            <div class="info-item">
+              <strong>WhatsApp y Teléfono</strong>
+              <p id="contactPhoneDisplay">+52 1 55 1234 5678</p>
+            </div>
+            <div class="info-item">
+              <strong>Correo</strong>
+              <p>contacto@casanavaja.mx</p>
+            </div>
+          </div>
+
+          <form class="booking-panel" id="contactForm">
+            <h3 style="margin-bottom: 14px;">Mensaje rápido</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contactName">Nombre</label>
+                <input type="text" id="contactName" placeholder="Tu nombre" required />
+              </div>
+              <div class="form-group">
+                <label for="contactTopic">Asunto</label>
+                <select id="contactTopic">
+                  <option value="Disponibilidad de horario">Disponibilidad de horario</option>
+                  <option value="Corte a domicilio o evento">Corte a domicilio o evento</option>
+                  <option value="Información de servicios">Información de servicios</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">Mensaje</label>
+              <textarea id="contactMessage" rows="3" placeholder="Escribe tu consulta..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-burgundy">Enviar consulta por WhatsApp</button>
+            <div class="feedback-msg" id="contactFeedback"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL DE GALERÍA -->
+  <div class="modal-backdrop" id="galleryModal" aria-hidden="true">
+    <div class="modal-card">
+      <img id="modalImage" src="" alt="" />
+      <div class="modal-body">
+        <div>
+          <span id="modalCategory" style="font-size: 0.75rem; color: var(--burgundy); font-weight: 700; text-transform: uppercase;"></span>
+          <h3 id="modalTitle"></h3>
+        </div>
+        <button type="button" class="btn btn-dark" id="closeModalBtn">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container footer-wrap">
+      <div>
+        <strong style="color: #fff;">Casa Navaja</strong> · Barbería Clásica y Contemporánea
+      </div>
+      <div class="footer-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#galeria">Galería</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#cita">Cita</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
